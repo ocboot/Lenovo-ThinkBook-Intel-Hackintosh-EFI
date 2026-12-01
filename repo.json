@@ -1,0 +1,43 @@
+{
+  "repo": "Lenovo-ThinkBook-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo ThinkBook Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo ThinkBook Intel (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "thinkbook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/ThinkBook/13s",
+      "slug": "lenovo-thinkbook-13s-efi",
+      "title_en": "Lenovo ThinkBook 13s",
+      "folder": "Lenovo-ThinkBook-13s",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/ThinkBook/14-IIL 15-IIL 14-IML 15-IML",
+      "slug": "lenovo-thinkbook-14-iil-15-iil-14-iml-15-iml-efi",
+      "title_en": "Lenovo ThinkBook 14-IIL 15-IIL 14-IML 15-IML",
+      "folder": "Lenovo-ThinkBook-14-IIL-15-IIL-14-IML-15-IML",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/ThinkBook/15p",
+      "slug": "lenovo-thinkbook-15p-efi",
+      "title_en": "Lenovo ThinkBook 15p",
+      "folder": "Lenovo-ThinkBook-15p",
+      "version": "1.0.8"
+    }
+  ]
+}
