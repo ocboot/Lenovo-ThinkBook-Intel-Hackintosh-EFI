@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Lenovo ThinkBook Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo ThinkBook Intel (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Lenovo ThinkBook Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
