@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Lenovo ThinkBook 13s** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-13s-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-13s-efi/)
-- **Lenovo ThinkBook 14-IIL 15-IIL 14-IML 15-IML** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-14-IIL-15-IIL-14-IML-15-IML-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-14-iil-15-iil-14-iml-15-iml-efi/)
-- **Lenovo ThinkBook 15p** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-15p-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-15p-efi/)
+- **Lenovo ThinkBook 13s** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-13s-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-13s-hackintosh-efi/)
+- **Lenovo ThinkBook 14-IIL 15-IIL 14-IML 15-IML** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-14-IIL-15-IIL-14-IML-15-IML-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-14-iil-15-iil-14-iml-15-iml-hackintosh-efi/)
+- **Lenovo ThinkBook 15p** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-15p-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-15p-hackintosh-efi/)
 
 ## Installation Guide
 
